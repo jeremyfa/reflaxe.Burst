@@ -24,8 +24,6 @@ namespace T_Classes
 
 		public static void __ctor(global::T_Classes.Counter* self)
 		{
-			self->value = 5;
-			self->next = null;
 			self->next = null;
 			self->value = 5;
 		}

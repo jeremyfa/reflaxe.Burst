@@ -26,7 +26,6 @@ namespace T_Enums
 		public static void __ctor(global::T_Enums.Machine* self)
 		{
 			self->mode = global::T_Enums.Mode.Off;
-			self->mode = global::T_Enums.Mode.Off;
 		}
 
 		public static double level(global::T_Enums.Machine* self)

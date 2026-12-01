@@ -26,8 +26,6 @@ namespace T_Vectors
 		public static void __ctor(global::T_Vectors.Buffer* self, int size)
 		{
 			global::Reflaxe.Burst.HxArena* __a = self->__arena;
-			self->spare = default(global::Reflaxe.Burst.HxVector<double>);
-			self->ints = (global::Reflaxe.Burst.HxVector<int>.Alloc(__a, 4));
 			self->ints = (global::Reflaxe.Burst.HxVector<int>.Alloc(__a, 4));
 			self->spare = default(global::Reflaxe.Burst.HxVector<double>);
 			self->data = global::T_Vectors.Buffer.make(__a, size, default(global::Reflaxe.Burst.HxVector<double>));

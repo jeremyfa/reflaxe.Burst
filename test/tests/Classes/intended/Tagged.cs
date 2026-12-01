@@ -26,7 +26,6 @@ namespace T_Classes
 		public static void __ctor(global::T_Classes.Tagged* self)
 		{
 			self->tag = 9;
-			self->tag = 9;
 			global::T_Classes.Counter.__ctor((global::T_Classes.Counter*)self);
 		}
 

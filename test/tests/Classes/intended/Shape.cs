@@ -14,7 +14,6 @@ namespace T_Classes
 		public static void __ctor(global::T_Classes.Shape* self, int id2)
 		{
 			self->scale = 2.0;
-			self->scale = 2.0;
 			self->id = id2;
 		}
 

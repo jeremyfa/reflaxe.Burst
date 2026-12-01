@@ -26,8 +26,6 @@ namespace T_Classes
 
 		public static void __ctor(global::T_Classes.Circle* self, int id, double r2)
 		{
-			self->r = 1.0;
-			self->hits = 0;
 			self->hits = 0;
 			self->r = 1.0;
 			global::T_Classes.Shape.__ctor((global::T_Classes.Shape*)self, id);

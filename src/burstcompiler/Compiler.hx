@@ -392,7 +392,8 @@ class Compiler extends DirectToStringCompiler {
 
 		curClass = classType;
 
-		// Fields. Their default values are set by the constructor.
+		// Fields. Their default values are set by the constructor: `inits`
+		// is only used for a class that Haxe gave no constructor to.
 		final inits: Array<String> = [];
 		for(v in varFields) {
 			final field = v.field;
@@ -434,6 +435,8 @@ class Compiler extends DirectToStringCompiler {
 
 	function compileConstant(v: ClassVarData): Null<String> {
 		final field = v.field;
+		// What Haxe keeps of the metadata of a class for its reflection
+		if(field.name == "__meta__" || field.name == "__rtti") return null;
 		final expr = field.expr();
 		final isInline = switch(field.kind) {
 			case FVar(AccInline, _): true;
@@ -520,10 +523,12 @@ class Compiler extends DirectToStringCompiler {
 		curRet = null;
 
 		if(f != null) {
+			// Haxe already wrote the default values of the fields at the
+			// start of the constructor it gives us
 			final args = compileArgs(f);
 			resetLocals([for(a in args) a.name]);
 			final body = f.expr != null ? statements(f.expr, "\t\t\t") : "";
-			return { args: args, body: inits.join("") + body };
+			return { args: args, body: body };
 		}
 
 		// No constructor of its own: the one of the nearest parent that has
