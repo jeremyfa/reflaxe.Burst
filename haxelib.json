@@ -1,0 +1,18 @@
+{
+  "name": "reflaxe.Burst",
+  "version": "0.1.0",
+  "description": "Haxe to Burst-compatible C# (Unity High Performance C#), built with Reflaxe",
+  "url": "https://github.com/jeremyfa/reflaxe.Burst",
+  "license": "MIT",
+  "tags": ["reflaxe", "csharp", "unity", "burst"],
+  "dependencies": {
+    "reflaxe": "git:https://github.com/jeremyfa/reflaxe"
+  },
+  "classPath": "src/",
+  "releasenote": "Initial version.",
+  "reflaxe": {
+    "name": "Burst",
+    "abbv": "burst",
+    "stdPaths": ["std", "std/burst/_std"]
+  }
+}

@@ -1,0 +1,4 @@
+-D burst
+-D reflaxe.burst
+-D retain-untyped-meta
+--macro burstcompiler.CompilerInit.Start()

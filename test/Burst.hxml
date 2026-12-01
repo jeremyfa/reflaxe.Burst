@@ -1,0 +1,13 @@
+# What every test needs to be compiled to Burst C#. The runner adds the
+# class path of the test, its namespace and its output directory.
+-cp ../../reflaxe/src
+../../reflaxe/extraParams.hxml
+-D reflaxe
+-cp ../std
+-cp ../std/burst/_std
+-cp ../src
+../extraParams.hxml
+-cp lib
+-D reflaxe.dont_output_metadata_id
+-D burst-no-runtime
+Main

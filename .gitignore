@@ -1,0 +1,15 @@
+.DS_Store
+out/
+test/_build/
+test/unity/Library/
+test/unity/Temp/
+test/unity/Logs/
+test/unity/obj/
+test/unity/UserSettings/
+test/unity/Assets/Generated/
+test/unity/Assets/Generated.meta
+*.csproj.user
+test/unity/ProjectSettings/
+test/unity/Packages/packages-lock.json
+test/unity/burst-results.txt
+test/unity/**/*.meta
